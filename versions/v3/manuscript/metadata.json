@@ -1,0 +1,15 @@
+{
+  "id": "hak-kozerenko-2026-triameter-question-one",
+  "revision": 3,
+  "problem_ids": ["hak-kozerenko-2026-triameter-question-one"],
+  "topic": "Graph triameter, independence number and vertex connectivity",
+  "title": "Chains of split cliques and their connectivity: An answer to Hak and Kozerenko's Question 1",
+  "creators": [
+    {"name": "Haobo Ma", "affiliation": "ChronoAI Pte Ltd, Singapore"},
+    {"name": "Wenlin Zhang", "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"}
+  ],
+  "abstract": "We answer the k=1 case of Question 1 in §7 of Hak and Kozerenko's Triameter, distance packings, and vertex connectivity (arXiv:2611.17259v1) by showing that a finite connected graph has triameter 4α−1 exactly when it consists of a central clique with three possibly empty chains of split cliques. A projection onto a triangle with attached paths gives a partition, and independent sets avoiding one part at a time force each part to be a clique. For a noncomplete graph of this form, vertex connectivity is the smallest maximum matching size over the interfaces between consecutive cliques.",
+  "summary": "The Lean declaration D5.S3.Combinatorics.Graph.Triameter.question1 proves the split-clique classification. Proposition 2 uses the written proof to identify all minimum vertex cuts and attain the integer connectivity bound at fixed order and independence number.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/6b8f8ac7e348407cbe2434a5ff8cdc860deda03d/D5/S3/Combinatorics/Graph/Triameter/CliqueChains.lean#L437"
+}

@@ -1,0 +1,82 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:hak-kozerenko-2026-triameter-question-one:3:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "6b8f8ac7e348407cbe2434a5ff8cdc860deda03d",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/6b8f8ac7e348407cbe2434a5ff8cdc860deda03d/D5/S3/Combinatorics/Graph/Triameter/CliqueChains.lean#L437"
+      },
+      "lineage": "collected:hak-kozerenko-2026-triameter-question-one:s1",
+      "macros": {
+        "\\tr": "\\operatorname{tr}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "hak-kozerenko-2026-triameter-question-one",
+      "scope": "in_scope",
+      "statement": "Let $G$ be a finite connected simple graph. Then $\\tr(G)=4\\alpha(G)-1$ if and only if $G$ has the following form. For $i=1,2,3$, choose an integer $q_i\\ge0$ and partition the vertices into nonempty layers $L_{i,d}$, $0\\le d\\le 2q_i$. The central part $\\bigcup_i L_{i,0}$ is a clique. For each $i$ and $1\\le t\\le q_i$, the part $L_{i,2t-1}\\cup L_{i,2t}$ is a clique. The only edges between parts are between $L_{i,2t}$ and $L_{i,2t+1}$ for $0\\le t<q_i$, with at least one edge across each such interface. The edge sets at the interfaces are otherwise arbitrary.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Chains of split cliques and their connectivity: An answer to Hak and Kozerenko's Question 1",
+      "toolchain": null,
+      "version": 3,
+      "work": "hak-kozerenko-2026-triameter-question-one"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:hak-kozerenko-2026-triameter-question-one:3:s2",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "6b8f8ac7e348407cbe2434a5ff8cdc860deda03d",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/6b8f8ac7e348407cbe2434a5ff8cdc860deda03d/D5/S3/Combinatorics/Graph/Triameter/CliqueChains.lean#L437"
+      },
+      "lineage": "collected:hak-kozerenko-2026-triameter-question-one:s2",
+      "macros": {
+        "\\tr": "\\operatorname{tr}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "hak-kozerenko-2026-triameter-question-one",
+      "scope": "in_scope",
+      "statement": "Let $G$ be a noncomplete equality graph. Fix any decomposition as in Theorem~\\ref{thm:main}, so $Q=\\sum_i q_i\\ge1$. For each interface $I$, let $\\nu(I)$ be the maximum matching size of the bipartite graph consisting of its edges. Then\n\\[\n  \\kappa(G)=\\min_I \\nu(I).\n\\]\nEvery minimum vertex cut is a minimum vertex cover of an interface attaining this minimum, and every such cover is a minimum vertex cut. For a fixed independence number $\\alpha\\ge2$ and order $n\\ge 2\\alpha+1$, the largest possible connectivity of an equality graph is $\\lfloor(n-3)/(2(\\alpha-1))\\rfloor$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Chains of split cliques and their connectivity: An answer to Hak and Kozerenko's Question 1",
+      "toolchain": null,
+      "version": 3,
+      "work": "hak-kozerenko-2026-triameter-question-one"
+    }
+  ]
+}

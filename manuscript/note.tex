@@ -1,0 +1,100 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Chains of split cliques and their connectivity: an answer to Hak and Kozerenko's Question 1},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Triameter, independence number and vertex connectivity; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\DeclareMathOperator{\tr}{tr}
+
+\title{Chains of split cliques and their connectivity\\[2pt]\large An answer to Hak and Kozerenko's Question~1}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore; ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We answer the $k=1$ case of Question~1 in \S7 of Hak and Kozerenko's \emph{Triameter, distance packings, and vertex connectivity} (arXiv:2611.17259v1) by showing that a finite connected graph has triameter $4\alpha-1$ exactly when it consists of a central clique with three possibly empty chains of split cliques. A projection onto a triangle with attached paths gives a partition, and independent sets avoiding one part at a time force each part to be a clique. For a noncomplete graph of this form, vertex connectivity is the smallest maximum matching size over the interfaces between consecutive cliques.
+\end{abstract}
+
+\section{The equality graphs}
+For a finite connected simple graph $G$, write $d_G$ for shortest-path distance, $\alpha(G)$ for its independence number, and $\tr(G)$ for the maximum of $d_G(a_1,a_2)+d_G(a_1,a_3)+d_G(a_2,a_3)$ over triples (allowing repetitions). For graphs of order at least three a maximum is attained on distinct vertices. A repeated pair gives at most twice the diameter, and any diameter pair with a third vertex gives at least that much by the triangle inequality.
+We call a finite connected simple graph $G$ with at least three vertices an \emph{equality graph} if $\tr(G)=4\alpha(G)-1$.
+Hak and Kozerenko \cite[Theorem~1.1 and \S7, Question~1]{HK} prove $\tr(G)\le 4\alpha(G)-1$ and describe the distances of a maximizing triple at equality. Their nonexpanding projection onto a triangle with attached paths \cite[Lemma~3.2]{HK} identifies the layers in our characterization. Question~1 also appears in their second version \cite[\S7]{HKtwo}.
+
+Two earlier classifications intersect the equality family. At order $n=2\alpha(G)+1$ the target triameter is $2n-3$, so Das and Abdio\u{g}lu's theorem \cite[Theorem~4.3]{DA} gives a triangle with attached paths. Kozerenko's classification at triameter $7$ \cite[Theorem~3.1(4)]{Koz} applies to the equality problem for block graphs of independence number $2$. Theorem~\ref{thm:main} allows arbitrary orders and does not require $G$ to be a block graph.
+
+\begin{theorem}\label{thm:main}
+Let $G$ be a finite connected simple graph. Then $\tr(G)=4\alpha(G)-1$ if and only if $G$ has the following form. For $i=1,2,3$, choose an integer $q_i\ge0$ and partition the vertices into nonempty layers $L_{i,d}$, $0\le d\le 2q_i$. The central part $\bigcup_i L_{i,0}$ is a clique. For each $i$ and $1\le t\le q_i$, the part $L_{i,2t-1}\cup L_{i,2t}$ is a clique. The only edges between parts are between $L_{i,2t}$ and $L_{i,2t+1}$ for $0\le t<q_i$, with at least one edge across each such interface. The edge sets at the interfaces are otherwise arbitrary.
+\end{theorem}
+
+\begin{proof}
+\textbf{From equality to even paths.}
+Suppose $\tr(G)=4\alpha(G)-1$ and choose a maximizing triple $(a_1,a_2,a_3)$. Repeated vertices give an even sum, so these vertices are distinct. Put $p=\tr(G)$ and $\ell_i=(p-1)/2-d_G(a_j,a_k)$, where $\{i,j,k\}=\{1,2,3\}$. These are integers since $p$ is odd, and $\ell_i\ge0$ since $p-2d_G(a_j,a_k)$ is an odd nonnegative integer by the triangle inequality.
+Thus $d_G(a_i,a_j)=\ell_i+\ell_j+1$. Let $H$ be the triangle with roots $(i,0)$ and paths with vertices $(i,0),\ldots,(i,\ell_i)$ attached to them. The tips are $(i,\ell_i)$.
+
+Here is the projection in the odd-perimeter case of \cite[Lemma~3.2]{HK}. For $x\in V(G)$, if $d_G(x,a_i)\le\ell_i$, send $x$ to $(i,\ell_i-d_G(x,a_i))$. The triangle inequality makes $i$ unique. If no such $i$ exists, send $x$ to $(1,0)$. On an edge $xy$, distances to each $a_i$ change by at most one. If both endpoints are assigned by the distance test to the same path, their depths differ by at most one. If only one passes the test, its depth is zero. If they pass for different paths, say $i$ and $j$, then
+\[
+ \ell_i+\ell_j+1=d_G(a_i,a_j)\le d_G(a_i,x)+1+d_G(y,a_j),
+\]
+so both depths are zero. In all cases the edge is collapsed or mapped to an edge. The tips have the same pairwise distances as the $a_i$. Consequently the image of a shortest $a_i$--$a_j$ path is the unique shortest path between the corresponding tips. It has no collapsed steps and uses both legs and the direct root edge. Such paths cover every vertex and edge of $H$. In particular all fibres are nonempty, all edges of $H$ are represented, and a choice of one vertex per fibre over any independent set in $H$ gives an independent set in $G$.
+
+Write $\ell_i=2q_i+\varepsilon_i$ with $q_i=\lfloor\ell_i/2\rfloor$ and $\varepsilon_i\in\{0,1\}$. Put $Q=q_1+q_2+q_3$ and $r=\sum_i\varepsilon_i$. The equality reads $4\alpha(G)-1=4Q+2r+3$, so $r=0$ or $2$. If $r=2$, select the positive odd depths on the two odd paths and the even depths (including the root) on the remaining path. These vertices are independent in $H$, giving $\alpha(G)\ge Q+3$, contrary to $\alpha(G)=Q+2$. Hence $r=0$ and $\alpha(G)=Q+1$.
+
+\paragraph{Why each part is a clique.}
+Take the fibres of the projection as layers. The only possible edges between different parts are the stated interfaces, and each is represented. If two vertices in the central part were nonadjacent, add them to the lifts of all positive even depths. These give an independent set of size $Q+2$ because each selected depth is at least two from every root.
+
+For the peripheral part at depths $2t-1,2t$ of path $i$, select the odd depths $1,3,\ldots,2t-3$ and the even depths $2t+2,2t+4,\ldots,2q_i$ on path $i$. On the other two paths select all positive even depths and also one of their roots. The selected vertices are independent since on each path consecutive selected depths differ by at least two, and only one root is used. None is equal or adjacent to either model vertex of the omitted part. The count is $(t-1)+(q_i-t)+\sum_{j\ne i}q_j+1=Q$. Two nonadjacent vertices in that part, together with lifts of the selected vertices, would again give $Q+2$. This proves completeness of every part, including the first and last on each nonempty chain.
+
+\paragraph{From split cliques to equality.}
+Conversely, put $Q=q_1+q_2+q_3$. The graph described is connected since all parts are cliques and every interface is nonempty. An independent set uses at most one vertex per part, so $\alpha(G)\le Q+1$. A representative from each positive even layer and one from the centre form an independent set, proving equality in this count. Mapping each layer to its labelled vertex in the even-path triangle does not increase distances, because each edge is collapsed or maps to an edge. Thus representatives of the three tip layers give perimeter at least $4Q+3$, also when some tips are roots. The bound $\tr(G)\le4\alpha(G)-1$ of \cite[Theorem~1.1]{HK} applies since the centre contains at least three vertices. Together these inequalities give $\tr(G)=4Q+3$.
+\end{proof}
+
+\paragraph{Formal statement.}
+The Lean declaration\newline
+\href{https://github.com/the-omega-institute/trureturing/blob/6b8f8ac7e348407cbe2434a5ff8cdc860deda03d/D5/S3/Combinatorics/Graph/Triameter/CliqueChains.lean\#L437}{\texttt{D5.S3.Combinatorics.Graph.Triameter.question1}}\newline
+proves both directions of Theorem~\ref{thm:main}, using a surjection to the even-path triangle to specify the layers.
+
+\clearpage
+\section{Vertex connectivity of the equality graphs}
+Hak and Kozerenko's separator bound \cite[Lemma~6.1 and (9)]{HKtwo} gives $2(\alpha(G)-1)\kappa(G)\le |V(G)|-3$ at triameter $4\alpha(G)-1$. The split-clique structure identifies the cuts that determine $\kappa(G)$ and gives examples attaining the integer upper bound at every feasible order and independence number.
+
+\begin{proposition}\label{prop:cuts}
+Let $G$ be a noncomplete equality graph. Fix any decomposition as in Theorem~\ref{thm:main}, so $Q=\sum_i q_i\ge1$. For each interface $I$, let $\nu(I)$ be the maximum matching size of the bipartite graph consisting of its edges. Then
+\[
+  \kappa(G)=\min_I \nu(I).
+\]
+Every minimum vertex cut is a minimum vertex cover of an interface attaining this minimum, and every such cover is a minimum vertex cut. For a fixed independence number $\alpha\ge2$ and order $n\ge 2\alpha+1$, the largest possible connectivity of an equality graph is $\lfloor(n-3)/(2(\alpha-1))\rfloor$.
+\end{proposition}
+
+\begin{proof}
+Contracting the cliques of the partition and taking one edge per interface gives a tree. If every interface retains an edge after deleting a set $S$, each part has a surviving vertex since it meets an interface. The surviving cliques and edges then form a connected graph. Thus any vertex cut contains a vertex cover of an interface. Conversely, removing a cover contained in the two layers of one interface destroys all edges across the corresponding tree edge. Each incident clique contains a nonempty layer outside those two layers, so both sides survive. Taking minimum sizes and using K\"onig's matching theorem \cite[Theorem~2.1.1]{Diestel} proves the formula. A minimum cut must be a cover of minimum size for one of the interfaces it destroys.
+
+The $Q=\alpha-1$ interfaces use $2Q$ distinct layers, each of size at least $\kappa(G)$ by the matching formula. The three unused layers are nonempty. To attain the upper bound for order $n$, set $m=\lfloor(n-3)/(2Q)\rfloor\ge1$ and use one chain of $Q$ cliques. Give each of its $2Q$ interface layers $m$ vertices, with a perfect matching at each interface. Give the three unused layers one vertex each and place the remaining $n-2Qm-3$ vertices in any one of them. Theorem~\ref{thm:main} and the independent set in its proof give $\tr(G)=4\alpha-1$ and $\alpha=Q+1$. The matching formula gives $\kappa(G)=m$.
+\end{proof}
+
+The classification concerns $k=1$. The higher-$k$ equality graphs in Question~1 and the higher-point problem posed in Question~3 of the first version are not addressed here \cite[\S7]{HK}, \cite[\S7]{HKtwo}. He \cite{He} treats the fixed-order minimum-degree problem in Question~2.
+
+\small
+\begin{thebibliography}{9}
+\raggedright
+\bibitem{HK} A. Hak and S. Kozerenko, \emph{Triameter, distance packings, and vertex connectivity}, \href{https://arxiv.org/html/2611.17259v1\#S7.p2.1}{arXiv:2611.17259v1} (2026), \href{https://doi.org/10.48550/arXiv.2611.17259}{doi:10.48550/arXiv.2611.17259}.
+\bibitem{HKtwo} A. Hak and S. Kozerenko, \emph{Triameter, distance packings, and vertex connectivity}, \href{https://arxiv.org/html/2611.17259v2}{arXiv:2611.17259v2}, 6 December 2026.
+\bibitem{DA} A. Das and C. Abdio\u{g}lu, \emph{On Triameter of a Graph}, Necmettin Erbakan Univ. J. Sci. Eng. \textbf{7}(3) (2025), 535--543, \href{https://doi.org/10.47112/neufmbd.2026.112}{doi:10.47112/neufmbd.2026.112}.
+\bibitem{Koz} S. Kozerenko, \emph{Graphs with small triameters}, Discrete Math. Lett. \textbf{18} (2026), 55--62, \href{https://doi.org/10.47443/dml.2026.127}{doi:10.47443/dml.2026.127}.
+\bibitem{Diestel} R. Diestel, \emph{Graph Theory}, 5th ed., Springer, 2017, \href{https://doi.org/10.1007/978-3-662-53622-3}{doi:10.1007/978-3-662-53622-3}.
+\bibitem{He} Z. He, \emph{Exact triameter with prescribed order and minimum degree}, preprint, 30 November 2026, \href{https://doi.org/10.5281/zenodo.24670004}{doi:10.5281/zenodo.24670004}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}

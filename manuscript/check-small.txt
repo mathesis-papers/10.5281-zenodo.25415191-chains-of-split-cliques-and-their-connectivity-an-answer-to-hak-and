@@ -1,0 +1,7 @@
+Order | connected labelled graphs | tr = 4 alpha - 1 | layer construction
+    1 |                         1 |                0 |                  0
+    2 |                         1 |                0 |                  0
+    3 |                         4 |                1 |                  1
+    4 |                        38 |                1 |                  1
+    5 |                       728 |               61 |                 61
+    6 |                     26704 |              571 |                571

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Chains of split cliques and their connectivity: An answer to Hak and Kozerenko's Question 1"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-19"
+version: "3"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/hak-kozerenko-2026-triameter-question-one?version=3"
+license: "CC-BY-4.0"

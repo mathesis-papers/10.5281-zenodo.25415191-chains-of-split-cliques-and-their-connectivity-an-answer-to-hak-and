@@ -1,0 +1,4 @@
+One interface with 3 vertices per side: 511 edge sets
+Two interfaces with 2 vertices per side, layer pairs ((0, 3), (4, 5)): 225 edge sets
+Two interfaces with 2 vertices per side, layer pairs ((0, 3), (1, 6)): 225 edge sets
+Sharp order examples: 36 graphs, 1–3 blocks and vertex connectivity 1–3

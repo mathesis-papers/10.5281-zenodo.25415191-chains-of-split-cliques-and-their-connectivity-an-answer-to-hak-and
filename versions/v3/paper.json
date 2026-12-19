@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 60487,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "34bd9607e6ae728e37ed6b652ff82984e643861d6fefa6399086f234d6bee8c7",
+      "sha256": "34bd9607e6ae728e37ed6b652ff82984e643861d6fefa6399086f234d6bee8c7"
+    },
+    "source": {
+      "bytes": 9860,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "379c7d48c7ae5d944a53f8c37374f04228819b999e43d96f8888a156c3cae68c",
+      "sha256": "379c7d48c7ae5d944a53f8c37374f04228819b999e43d96f8888a156c3cae68c"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We answer the k=1 case of Question 1 in §7 of Hak and Kozerenko's Triameter, distance packings, and vertex connectivity (arXiv:2611.17259v1) by showing that a finite connected graph has triameter 4α−1 exactly when it consists of a central clique with three possibly empty chains of split cliques. A projection onto a triangle with attached paths gives a partition, and independent sets avoiding one part at a time force each part to be a clique. For a noncomplete graph of this form, vertex connectivity is the smallest maximum matching size over the interfaces between consecutive cliques.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 3,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "6b8f8ac7e348407cbe2434a5ff8cdc860deda03d",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/6b8f8ac7e348407cbe2434a5ff8cdc860deda03d/D5/S3/Combinatorics/Graph/Triameter/CliqueChains.lean#L437"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 60487,
+      "sha256": "34bd9607e6ae728e37ed6b652ff82984e643861d6fefa6399086f234d6bee8c7",
+      "url": "/api/v1/collected-papers/hak-kozerenko-2026-triameter-question-one/files/pdf?version=3"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-19T10:43:34.627451203Z",
+    "record": "hak-kozerenko-2026-triameter-question-one",
+    "repository_name": "10.5281-zenodo.25415191-chains-of-split-cliques-and-their-connectivity-an-answer-to-hak-and",
+    "source": {
+      "bytes": 9860,
+      "sha256": "379c7d48c7ae5d944a53f8c37374f04228819b999e43d96f8888a156c3cae68c",
+      "url": "/api/v1/collected-papers/hak-kozerenko-2026-triameter-question-one/files/source?version=3"
+    },
+    "title": "Chains of split cliques and their connectivity: An answer to Hak and Kozerenko's Question 1",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-19T10:43:34.627451203Z",
+        "revision": "3",
+        "version": 3,
+        "version_label": null
+      }
+    ],
+    "work": "hak-kozerenko-2026-triameter-question-one"
+  }
+}

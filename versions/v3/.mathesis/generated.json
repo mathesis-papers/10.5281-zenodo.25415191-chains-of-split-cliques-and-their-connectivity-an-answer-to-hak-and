@@ -1,0 +1,40 @@
+{
+  "generated_paths": [
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "CONTRIBUTING.md",
+    "LICENSES/CC-BY-4.0.txt",
+    "README.md",
+    "formalization/nodes.json",
+    "manuscript/README.md",
+    "manuscript/check-cuts.txt",
+    "manuscript/check-small.txt",
+    "manuscript/check_cuts.py",
+    "manuscript/check_small.py",
+    "manuscript/metadata.json",
+    "manuscript/note.tex",
+    "paper.json",
+    "paper.pdf",
+    "source.archive"
+  ],
+  "generator_version": "0.1.0",
+  "sha256": {
+    "CHANGELOG.md": "0aba12d4909817819bc27475ea200cdb9d7c9056b857767e39c80797a29f61dd",
+    "CITATION.cff": "392ac2b5598e36b10e7535ecb9574686df39c0f824a8b6f363c4758cca070acb",
+    "CONTRIBUTING.md": "8ed3b77e4a766e844a7ee8fbcacf28b433ac5de67ea525d2d39fd0c434b31476",
+    "LICENSES/CC-BY-4.0.txt": "58230517b7895aa219ff46a6ed63e67057a1582fb9ea054b16728a8c13525650",
+    "README.md": "754a7054d8519b966db0ee28d4383e88bad32ff7a881fe97010f7aebece61f8e",
+    "formalization/nodes.json": "78b61b5b701236648caea91b40148d7491b07daec8bff40cbc116aa2f5e6fbf0",
+    "manuscript/README.md": "d4f010eb37fe3b19d1f74d01a6b55c45aa6a48a77fdcc0edf9d411a556acc9fb",
+    "manuscript/check-cuts.txt": "b3028446b5dcdf1de188f613a247e6edcb6708735f2f8e708eff3a894e8a7ae8",
+    "manuscript/check-small.txt": "f8e314b2d3c7bf20698e850f02e0037f1cd1b826ff5e1e5dda2b13c8d004d6ad",
+    "manuscript/check_cuts.py": "23f526f068fe06abdc0c52f83b0fea6fbf3d72ae62ee82b25562260c5c63de5b",
+    "manuscript/check_small.py": "cb7e66c434136797e283a7e76e707bdfae201d4d4099c4a783da232c52a8d54f",
+    "manuscript/metadata.json": "428446eaad1b1a15ba14f11abb6f3228b676723cf8f90b583937a3992016909b",
+    "manuscript/note.tex": "74c65e8c6f1664b73ced239a371d12559b62db749548771d295c4a368f9b2162",
+    "paper.json": "f597cd2e075809f9a4308a1d4dfe8b92e7872ac1907fd0abf974632f11b10217",
+    "paper.pdf": "34bd9607e6ae728e37ed6b652ff82984e643861d6fefa6399086f234d6bee8c7",
+    "source.archive": "379c7d48c7ae5d944a53f8c37374f04228819b999e43d96f8888a156c3cae68c"
+  },
+  "snapshot_identity": "c6813c46655d3717ad4e23de616dc63af5f08aadb2bc7842ca89abc8a1c1f3e2"
+}
