@@ -5,13 +5,15 @@
 We answer the k=1 case of Question 1 in §7 of Hak and Kozerenko's Triameter, distance packings, and vertex connectivity (arXiv:2611.17259v1) by showing that a finite connected graph has triameter 4α−1 exactly when it consists of a central clique with three possibly empty chains of split cliques. A projection onto a triangle with attached paths gives a partition, and independent sets avoiding one part at a time force each part to be a clique. For a noncomplete graph of this form, vertex connectivity is the smallest maximum matching size over the interfaces between consecutive cliques.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25415192](https://doi.org/10.5281/zenodo.25415192)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25415191](https://doi.org/10.5281/zenodo.25415191)
 - License: CC-BY-4.0
 - Version: 3
 - Mathesis record: [hak-kozerenko-2026-triameter-question-one](https://mathesis-omega-research.apps.chrono-ai.fun/papers/hak-kozerenko-2026-triameter-question-one?version=3)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Chains of split cliques and their connectivity: An answer to Hak and Kozerenko's Question 1. Mathesis, version 3. https://mathesis-omega-research.apps.chrono-ai.fun/papers/hak-kozerenko-2026-triameter-question-one?version=3
+Haobo Ma, Wenlin Zhang (2026). Chains of split cliques and their connectivity: An answer to Hak and Kozerenko's Question 1. Mathesis, version 3. https://doi.org/10.5281/zenodo.25415192
 
 ## Statement progress
 
